@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.Zalper" parent="Theme.AppCompat.DayNight.NoActionBar">
+        <item name="colorAccent">@color/accent</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:fontFamily">@font/poppins</item>
+    </style>
+    <style name="Theme.Zalper.Splash" parent="Theme.Zalper">
+        <item name="android:windowBackground">@drawable/splash_bg</item>
+    </style>
+    <style name="Theme.Zalper.Detail" parent="Theme.Zalper">
+        <item name="android:windowTranslucentStatus">true</item>
+        <item name="android:windowTranslucentNavigation">true</item>
+    </style>
+</resources>

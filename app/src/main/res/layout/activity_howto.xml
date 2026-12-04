@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:background="@color/bg_dark">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="horizontal" android:gravity="center_vertical"
+        android:paddingStart="12dp" android:paddingTop="14dp">
+        <ImageView android:id="@+id/btnBack" android:layout_width="40dp" android:layout_height="40dp"
+            android:padding="9dp" android:src="@drawable/ic_back"/>
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="How to set a wallpaper" android:textSize="20sp" android:textStyle="bold"
+            android:textColor="@color/text_primary_dark" android:layout_marginStart="4dp"/>
+    </LinearLayout>
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:padding="24dp"
+        android:text="1. Open any wallpaper you like.\n\n2. Tap the &quot;Set wallpaper&quot; button at the bottom.\n\n3. Choose Home screen, Lock screen, or Both.\n\n4. Wait a moment while the image is applied.\n\nTip: downloaded wallpapers are saved in Pictures/Zalper so you can also set them from your gallery or system settings."
+        android:textColor="@color/text_primary_dark" android:textSize="15sp" android:lineSpacingMultiplier="1.35"/>
+</LinearLayout>

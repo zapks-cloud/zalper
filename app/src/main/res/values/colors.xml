@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_dark">#121216</color>
+    <color name="surface_dark">#1C1C22</color>
+    <color name="card_dark">#1E1E24</color>
+    <color name="accent">#7C4DFF</color>
+    <color name="accent_soft">#9D7BFF</color>
+    <color name="grad_start">#8B5CF6</color>
+    <color name="grad_end">#EC4899</color>
+    <color name="heart">#F43F5E</color>
+    <color name="text_primary_dark">#FFFFFF</color>
+    <color name="text_secondary_dark">#9CA0AB</color>
+    <color name="bg_light">#F5F5F7</color>
+    <color name="surface_light">#FFFFFF</color>
+    <color name="card_light">#FFFFFF</color>
+    <color name="text_primary_light">#17171C</color>
+    <color name="text_secondary_light">#6B7280</color>
+    <color name="chip_yellow">#F5DD51</color>
+    <color name="chip_green">#4ADE80</color>
+    <color name="chip_blue">#509CD5</color>
+    <color name="chip_pink">#F472B6</color>
+    <color name="chip_orange">#FB923C</color>
+</resources>

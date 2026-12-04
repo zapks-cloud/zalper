@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="wrap_content"
+    android:orientation="vertical" android:background="@drawable/bg_sheet"
+    android:padding="24dp">
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:text="Set wallpaper on" android:textSize="18sp" android:textStyle="bold"
+        android:textColor="@color/text_primary_dark" android:layout_marginBottom="18dp"/>
+    <TextView android:id="@+id/optHome" android:layout_width="match_parent" android:layout_height="52dp"
+        android:gravity="center_vertical" android:paddingStart="8dp"
+        android:text="Home screen" android:textSize="16sp" android:textColor="@color/text_primary_dark"/>
+    <TextView android:id="@+id/optLock" android:layout_width="match_parent" android:layout_height="52dp"
+        android:gravity="center_vertical" android:paddingStart="8dp"
+        android:text="Lock screen" android:textSize="16sp" android:textColor="@color/text_primary_dark"/>
+    <TextView android:id="@+id/optBoth" android:layout_width="match_parent" android:layout_height="52dp"
+        android:gravity="center_vertical" android:paddingStart="8dp"
+        android:text="Both" android:textSize="16sp" android:textColor="@color/text_primary_dark"/>
+</LinearLayout>

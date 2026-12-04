@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:background="@color/bg_dark">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="horizontal" android:gravity="center_vertical"
+        android:paddingStart="12dp" android:paddingTop="14dp">
+        <ImageView android:id="@+id/btnBack" android:layout_width="40dp" android:layout_height="40dp"
+            android:padding="9dp" android:src="@drawable/ic_back"/>
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="App update" android:textSize="20sp" android:textStyle="bold"
+            android:textColor="@color/text_primary_dark" android:layout_marginStart="4dp"/>
+    </LinearLayout>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1"
+        android:orientation="vertical" android:gravity="center" android:padding="32dp">
+        <ImageView android:layout_width="86dp" android:layout_height="86dp"
+            android:background="@drawable/btn_gradient" android:padding="22dp" android:src="@drawable/ic_z_white"/>
+        <TextView android:id="@+id/status" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_marginTop="24dp" android:text="Checking for updates…"
+            android:textColor="@color/text_primary_dark" android:textSize="16sp" android:textStyle="bold"
+            android:gravity="center"/>
+        <TextView android:id="@+id/details" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_marginTop="10dp" android:text=""
+            android:textColor="@color/text_secondary_dark" android:textSize="14sp" android:gravity="center"/>
+        <ProgressBar android:id="@+id/progress" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_marginTop="18dp"/>
+        <TextView android:id="@+id/btnUpdate" android:layout_width="match_parent" android:layout_height="52dp"
+            android:layout_marginTop="22dp" android:background="@drawable/btn_gradient" android:gravity="center"
+            android:text="Update now" android:textStyle="bold" android:textSize="16sp"
+            android:textColor="#FFFFFF" android:visibility="gone"/>
+    </LinearLayout>
+</LinearLayout>
