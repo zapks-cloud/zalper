@@ -20,7 +20,9 @@ public class DetailActivity extends AppCompatActivity {
         setContentView(R.layout.activity_detail);
         w = (Wallpaper) getIntent().getSerializableExtra("wall");
         ImageView img = findViewById(R.id.image);
-        Glide.with(this).load(w.largeUrl).thumbnail(Glide.with(this).load(w.previewUrl)).centerCrop().into(img);
+        if (w.localPath != null && new java.io.File(w.localPath).exists())
+            Glide.with(this).load(new java.io.File(w.localPath)).centerCrop().into(img);
+        else Glide.with(this).load(w.largeUrl).thumbnail(Glide.with(this).load(w.previewUrl)).centerCrop().into(img);
         findViewById(R.id.btnBack).setOnClickListener(v -> finish());
         findViewById(R.id.btnShare).setOnClickListener(v -> Util.share(this, w));
         findViewById(R.id.btnDownload).setOnClickListener(v -> {

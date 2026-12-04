@@ -57,19 +57,13 @@ public class OnboardingActivity extends AppCompatActivity {
     }
 
     private void drawDots(int sel) {
-        dots.removeAllViews();
+        int[] ids = {R.id.dot0, R.id.dot1, R.id.dot2};
         for (int i = 0; i < 3; i++) {
-            android.graphics.drawable.GradientDrawable gd = new android.graphics.drawable.GradientDrawable();
-            gd.setShape(android.graphics.drawable.GradientDrawable.RECTANGLE);
-            gd.setCornerRadius(Util.dp(this, 4));
-            int w = Util.dp(this, i == sel ? 22 : 8);
-            gd.setSize(w, Util.dp(this, 8));
-            gd.setColor(getColor(i == sel ? R.color.accent_soft : R.color.text_secondary_dark));
-            ImageView d = new ImageView(this);
-            d.setImageDrawable(gd);
-            LinearLayout.LayoutParams lp = new LinearLayout.LayoutParams(w, Util.dp(this, 8));
-            lp.setMargins(Util.dp(this, 4), Util.dp(this, 4), Util.dp(this, 4), Util.dp(this, 4));
-            dots.addView(d, lp);
+            View d = findViewById(ids[i]);
+            d.setBackgroundResource(i == sel ? R.drawable.dot_on : R.drawable.dot_off);
+            ViewGroup.LayoutParams lp = d.getLayoutParams();
+            lp.width = Util.dp(this, i == sel ? 22 : 8);
+            d.setLayoutParams(lp);
         }
     }
 

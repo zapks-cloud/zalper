@@ -1,6 +1,6 @@
 {
-  "versionCode": 1,
-  "versionName": "1.0",
-  "apkUrl": "https://github.com/zapks-cloud/zalper/releases/download/v1.0/zalper-1.0.apk",
-  "notes": "First release."
+  "versionCode": 2,
+  "versionName": "1.0.1",
+  "apkUrl": "https://github.com/zapks-cloud/zalper/releases/download/v1.0.1/zalper-1.0.1.apk",
+  "notes": "Responses cached for 24 hours, request rate cap, favorites saved on the device, onboarding dots fixed."
 }

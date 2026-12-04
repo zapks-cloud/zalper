@@ -47,7 +47,9 @@ public class ShotsTest {
     @Test public void all() throws Exception {
         android.content.Context c = androidx.test.core.app.ApplicationProvider.getApplicationContext();
         try (ActivityScenario<SplashActivity> s = ActivityScenario.launch(SplashActivity.class)) { shot(s, "1_splash"); }
-        try (ActivityScenario<OnboardingActivity> s = ActivityScenario.launch(OnboardingActivity.class)) { shot(s, "2_onboarding"); s.onActivity(a -> { android.view.ViewGroup d = a.findViewById(R.id.dots); System.out.println("DOTS " + d.getChildCount() + " " + d.getWidth() + "x" + d.getHeight() + " y=" + d.getY() + " vis=" + d.getVisibility() + " next y=" + a.findViewById(R.id.btnNext).getY()); }); }
+        try (ActivityScenario<OnboardingActivity> s = ActivityScenario.launch(OnboardingActivity.class)) { shot(s, "2_onboarding"); s.onActivity(a -> { android.view.ViewGroup d = a.findViewById(R.id.dots); android.view.View p = (android.view.View) d.getParent();
+            System.out.println("DOTS pt=" + p.getTop() + " ph=" + p.getHeight() + " dy=" + d.getTop() + " dh=" + d.getHeight() + " alpha=" + d.getAlpha() + " vis=" + d.getVisibility());
+            for (int k = 0; k < d.getChildCount(); k++) { android.view.View ch = d.getChildAt(k); System.out.println("DOTC " + ch.getLeft() + "," + ch.getTop() + " " + ch.getWidth() + "x" + ch.getHeight() + " vis=" + ch.getVisibility()); } }); }
         try (ActivityScenario<MainActivity> s = ActivityScenario.launch(MainActivity.class)) {
             shot(s, "3_home");
             s.onActivity(a -> ((com.google.android.material.bottomnavigation.BottomNavigationView) a.findViewById(R.id.bottomNav)).setSelectedItemId(R.id.nav_categories));

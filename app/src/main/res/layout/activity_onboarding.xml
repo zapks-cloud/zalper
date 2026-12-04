@@ -11,7 +11,14 @@
         android:layout_gravity="bottom" android:orientation="vertical"
         android:padding="28dp" android:gravity="center_horizontal">
         <LinearLayout android:id="@+id/dots" android:layout_width="wrap_content" android:layout_height="wrap_content"
-            android:orientation="horizontal" android:layout_marginBottom="22dp"/>
+            android:orientation="horizontal" android:layout_marginBottom="22dp">
+            <View android:id="@+id/dot0" android:layout_width="22dp" android:layout_height="8dp"
+                android:layout_marginEnd="8dp" android:background="@drawable/dot_on"/>
+            <View android:id="@+id/dot1" android:layout_width="8dp" android:layout_height="8dp"
+                android:layout_marginEnd="8dp" android:background="@drawable/dot_off"/>
+            <View android:id="@+id/dot2" android:layout_width="8dp" android:layout_height="8dp"
+                android:background="@drawable/dot_off"/>
+        </LinearLayout>
         <TextView android:id="@+id/btnNext" android:layout_width="match_parent" android:layout_height="52dp"
             android:background="@drawable/btn_gradient" android:gravity="center"
             android:text="Next" android:textStyle="bold" android:textSize="16sp"

@@ -37,7 +37,9 @@ public class WallAdapter extends RecyclerView.Adapter<WallAdapter.VH> {
         Wallpaper w = items.get(pos);
         Context c = h.itemView.getContext();
         h.image.getLayoutParams().height = Util.dp(c, 250);
-        Glide.with(c).load(w.previewUrl).centerCrop().into(h.image);
+        if (w.localPath != null && new java.io.File(w.localPath).exists())
+            Glide.with(c).load(new java.io.File(w.localPath)).centerCrop().into(h.image);
+        else Glide.with(c).load(w.previewUrl).centerCrop().into(h.image);
         h.itemView.setOnClickListener(v -> {
             Intent i = new Intent(c, DetailActivity.class);
             i.putExtra("wall", w);

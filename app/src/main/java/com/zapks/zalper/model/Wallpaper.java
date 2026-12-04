@@ -14,6 +14,7 @@ public class Wallpaper implements Serializable {
     public String author;
     public String pageUrl;
     public String source;
+    public String localPath;
 
     public Wallpaper() {}
 
@@ -29,6 +30,7 @@ public class Wallpaper implements Serializable {
         w.author = o.optString("author");
         w.pageUrl = o.optString("pageUrl");
         w.source = o.optString("source");
+        w.localPath = o.optString("localPath", null);
         return w;
     }
 
@@ -38,7 +40,7 @@ public class Wallpaper implements Serializable {
             o.put("id", id); o.put("previewUrl", previewUrl); o.put("largeUrl", largeUrl);
             o.put("fullUrl", fullUrl); o.put("width", width); o.put("height", height);
             o.put("tags", tags); o.put("author", author); o.put("pageUrl", pageUrl);
-            o.put("source", source);
+            o.put("source", source); o.put("localPath", localPath);
         } catch (Exception ignored) {}
         return o;
     }
