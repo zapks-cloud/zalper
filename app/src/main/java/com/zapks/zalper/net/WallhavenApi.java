@@ -26,6 +26,7 @@ public class WallhavenApi implements WallSource {
         if (query.q != null && !query.q.isEmpty()) term.append(query.q);
         String cat = Categories.wallhavenTerm(query.category);
         if (cat != null) term.append(term.length() > 0 ? " " : "").append(cat);
+        term.append(" -woman -women -girl -girls -model -people -person -female -anime -sexy -bikini -lingerie -cosplay -face -lady -man");
         if (term.length() > 0) u.append("&q=").append(URLEncoder.encode(term.toString(), "UTF-8"));
         if (query.color != null) {
             String hex = Categories.colorHex(query.color);

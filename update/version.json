@@ -1,6 +1,6 @@
 {
-  "versionCode": 4,
-  "versionName": "1.1.1",
-  "apkUrl": "https://github.com/zapks-cloud/zalper/releases/download/v1.1.1/zalper-1.1.1.apk",
-  "notes": "Search without the word filter. Original categories restored. Wallhaven SFW only."
+  "versionCode": 5,
+  "versionName": "1.1.2",
+  "apkUrl": "https://github.com/zapks-cloud/zalper/releases/download/v1.1.2/zalper-1.1.2.apk",
+  "notes": "Short exclusion list restored. Everything else open. Wallhaven SFW only."
 }

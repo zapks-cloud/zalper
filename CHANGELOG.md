@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.1.2
+- Short exclusion list restored (woman, girl, model, bikini, lingerie and similar). Everything else open. Wallhaven SFW only.
+
 ## 1.1.1
 - Word filter removed from searches. Wallhaven SFW purity stays on. Original categories restored.
 
