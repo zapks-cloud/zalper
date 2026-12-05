@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.1.1
+- Word filter removed from searches. Wallhaven SFW purity stays on. Original categories restored.
+
 ## 1.1.0
 - Pixabay removed. Images now come from Wallhaven only. No API key is embedded in the app.
 - Wallhaven results for categories and Home are sorted by favorites so Home is no longer empty.

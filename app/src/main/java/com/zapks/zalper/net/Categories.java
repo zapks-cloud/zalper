@@ -1,7 +1,7 @@
 package com.zapks.zalper.net;
 
 public class Categories {
-    public static final String[] NAMES = {"Nature", "Abstract", "Space", "Ocean", "Forest", "Waterfalls"};
+    public static final String[] NAMES = {"Nature", "Abstract", "Space", "Cars", "Animals", "Minimal", "City", "Dark"};
     public static final String[] COLOR_NAMES = {"Yellow", "Green", "Blue", "Pink", "Orange", "Red"};
     public static final String[] COLOR_KEYS = {"yellow", "green", "blue", "pink", "orange", "red"};
     public static final int[] COLOR_RES = {
@@ -13,9 +13,8 @@ public class Categories {
     public static String wallhavenTerm(String c) {
         if (c == null) return null;
         switch (c) {
-            case "Space": return "galaxy";
-            case "Forest": return "forest trees";
-            case "Waterfalls": return "waterfall";
+            case "Cars": return "car";
+            case "Animals": return "animal";
             default: return c.toLowerCase();
         }
     }

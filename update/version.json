@@ -1,6 +1,6 @@
 {
-  "versionCode": 3,
-  "versionName": "1.1.0",
-  "apkUrl": "https://github.com/zapks-cloud/zalper/releases/download/v1.1.0/zalper-1.1.0.apk",
-  "notes": "Wallhaven only images with a stricter filter, new categories, Pixabay removed."
+  "versionCode": 4,
+  "versionName": "1.1.1",
+  "apkUrl": "https://github.com/zapks-cloud/zalper/releases/download/v1.1.1/zalper-1.1.1.apk",
+  "notes": "Search without the word filter. Original categories restored. Wallhaven SFW only."
 }

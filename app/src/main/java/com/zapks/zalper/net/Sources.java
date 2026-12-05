@@ -13,7 +13,8 @@ public class Sources {
             "beach girl", "sexy", "nude", "naked", "bra", "underwear", "body", "legs", "lips", "fashion",
             "portrait", "glamour", "erotic", "cleavage", "female", "boy", "man", "people", "person", "face",
             "hot", "beauty", "dress", "tattoo", "skin", "bride", "couple", "dance", "yoga", "fitness"};
-    static final String[] SAFE_TOPICS = {"nature", "landscape", "ocean", "forest trees", "abstract", "galaxy", "waterfall"};
+    static final String[] SAFE_TOPICS = {"nature", "landscape", "mountains", "ocean", "forest", "sunset",
+            "abstract", "space", "galaxy", "city", "flowers", "animals", "minimal", "sky", "autumn", "dark", "cars"};
 
     static boolean ok(Wallpaper w) {
         String t = (" " + (w.tags == null ? "" : w.tags.toLowerCase().replace(",", " ")) + " ");
