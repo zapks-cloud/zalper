@@ -40,11 +40,11 @@ gradle assembleDebug
 Release builds read `KEYSTORE_PATH`, `KEYSTORE_PASS`, `KEY_ALIAS` and `KEY_PASS` from the environment.
 
 ## Sources
-Wallpapers come from `WallSource` implementations (`PixabayApi`, `WallhavenApi`) merged by `Sources`. Add a new class and register it there to plug in another source. Wallhaven requests use purity SFW only and stay under its 45 requests per minute limit.
+Wallpapers come from `WallSource` implementations (`WallhavenApi`) merged by `Sources`. Add a new class and register it there to plug in another source. Wallhaven requests use purity SFW only and stay under its 45 requests per minute limit.
 
 ## Credits
 - UI design: [4K Wallpapers App UI](https://www.figma.com/community/file/1330738288338602030/4k-wallpapers-app-ui) by Dipen Dobariya, CC BY 4.0. Adapted for Android.
-- Images from [Pixabay](https://pixabay.com) and [Wallhaven](https://wallhaven.cc). Images belong to their authors.
+- Images from [Wallhaven](https://wallhaven.cc). Images belong to their authors.
 
 See [NOTICE](NOTICE) for details.
 

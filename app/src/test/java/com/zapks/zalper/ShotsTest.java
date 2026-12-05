@@ -29,7 +29,7 @@ public class ShotsTest {
         while (System.currentTimeMillis() < end) { shadowOf(Looper.getMainLooper()).idle(); Thread.sleep(100); }
     }
     static void shot(ActivityScenario<?> sc, String name) throws Exception {
-        waitIdle(6000);
+        waitIdle(name.startsWith("3")||name.startsWith("4")||name.startsWith("7") ? 14000 : 1500);
         final Bitmap[] out = new Bitmap[1];
         sc.onActivity(a -> {
             android.view.View v = a.getWindow().getDecorView();
@@ -61,8 +61,8 @@ public class ShotsTest {
         }
         Intent g = new Intent(c, GridActivity.class); g.putExtra("title", "Nature"); g.putExtra("query", "nature");
         try (ActivityScenario<GridActivity> s = ActivityScenario.launch(g)) { shot(s, "7_grid"); }
-        Wallpaper w = new Wallpaper(); w.id = "px_1"; w.source = "Pixabay";
-        w.previewUrl = "https://cdn.pixabay.com/photo/2015/04/23/22/00/tree-736885_640.jpg";
+        Wallpaper w = new Wallpaper(); w.id = "wh_1"; w.source = "Wallhaven";
+        w.previewUrl = "https://w.wallhaven.cc/full/wq/wallhaven-wqjxpr.jpg";
         w.largeUrl = w.previewUrl; w.fullUrl = w.previewUrl;
         Intent d = new Intent(c, DetailActivity.class); d.putExtra("wall", w);
         try (ActivityScenario<DetailActivity> s = ActivityScenario.launch(d)) { shot(s, "8_detail"); }

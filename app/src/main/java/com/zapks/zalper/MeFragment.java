@@ -63,7 +63,7 @@ public class MeFragment extends Fragment {
         row(v, R.id.rowAbout, R.drawable.ic_info, "About", x ->
                 new AlertDialog.Builder(requireContext())
                         .setTitle("Zalper " + BuildConfigVersion.NAME)
-                        .setMessage("Images from Pixabay and Wallhaven.\n\nUI design: \"4K Wallpapers App UI\" by Dipen Dobariya, licensed CC BY 4.0 (creativecommons.org/licenses/by/4.0).")
+                        .setMessage("Images from Wallhaven (wallhaven.cc). Images belong to their authors.\n\nUI design: \"4K Wallpapers App UI\" by Dipen Dobariya, licensed CC BY 4.0 (creativecommons.org/licenses/by/4.0).")
                         .setPositiveButton("OK", null).show());
         Switch sw = v.findViewById(R.id.switchNight);
         sw.setChecked(Prefs.nightMode(requireContext()));

@@ -5,8 +5,8 @@ UI design: "4K Wallpapers App UI" by Dipen Dobariya, licensed CC BY 4.0
 Source: https://www.figma.com/community/file/1330738288338602030/4k-wallpapers-app-ui
 The design was adapted for this app (renamed, new Z logo, Android implementation).
 
-Images: Pixabay (https://pixabay.com) and Wallhaven (https://wallhaven.cc), loaded
-through their official public APIs. Images belong to their authors and are not
+Images: Wallhaven (https://wallhaven.cc), loaded
+through its official public API. Images belong to their authors and are not
 part of this repository.
 
 Fonts: Poppins, SIL Open Font License 1.1.

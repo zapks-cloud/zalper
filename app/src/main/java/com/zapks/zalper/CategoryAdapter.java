@@ -13,7 +13,7 @@ import com.bumptech.glide.Glide;
 import com.zapks.zalper.model.Wallpaper;
 import com.zapks.zalper.net.Categories;
 import com.zapks.zalper.net.Http;
-import com.zapks.zalper.net.PixabayApi;
+import com.zapks.zalper.net.WallhavenApi;
 import com.zapks.zalper.net.WallSource;
 import java.util.HashMap;
 import java.util.List;
@@ -49,8 +49,8 @@ public class CategoryAdapter extends RecyclerView.Adapter<CategoryAdapter.VH> {
         else new Thread(() -> {
             try {
                 WallSource.Query q = new WallSource.Query();
-                q.q = cat.toLowerCase(); q.perPage = 3; q.popular = true;
-                List<Wallpaper> r = new PixabayApi().search(q);
+                q.q = Categories.wallhavenTerm(cat); q.perPage = 3; q.popular = true;
+                List<Wallpaper> r = new WallhavenApi().search(q);
                 if (!r.isEmpty()) {
                     covers.put(cat, r.get(0).previewUrl);
                     Http.post(() -> { if (h.getBindingAdapterPosition() == i) notifyItemChanged(i); });
@@ -60,7 +60,7 @@ public class CategoryAdapter extends RecyclerView.Adapter<CategoryAdapter.VH> {
         h.itemView.setOnClickListener(v -> {
             Intent g = new Intent(c, GridActivity.class);
             g.putExtra("title", cat);
-            g.putExtra("query", cat.toLowerCase());
+            g.putExtra("query", Categories.wallhavenTerm(cat));
             c.startActivity(g);
         });
     }

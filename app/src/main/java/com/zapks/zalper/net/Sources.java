@@ -6,15 +6,14 @@ import java.util.List;
 
 /** Queries every registered source in parallel and interleaves results. */
 public class Sources {
-    public static final WallSource[] ALL = { new PixabayApi(), new WallhavenApi() };
+    public static final WallSource[] ALL = { new WallhavenApi() };
 
     /** Words that must never appear in a result's tags. Conservative on purpose. */
     static final String[] BLOCKED = {"woman", "women", "girl", "lady", "model", "bikini", "lingerie", "swimsuit",
             "beach girl", "sexy", "nude", "naked", "bra", "underwear", "body", "legs", "lips", "fashion",
             "portrait", "glamour", "erotic", "cleavage", "female", "boy", "man", "people", "person", "face",
             "hot", "beauty", "dress", "tattoo", "skin", "bride", "couple", "dance", "yoga", "fitness"};
-    static final String[] SAFE_TOPICS = {"nature", "landscape", "mountains", "ocean", "forest", "sunset",
-            "abstract", "space", "galaxy", "city skyline", "flowers", "animals", "minimal", "sky", "autumn"};
+    static final String[] SAFE_TOPICS = {"nature", "landscape", "ocean", "forest trees", "abstract", "galaxy", "waterfall"};
 
     static boolean ok(Wallpaper w) {
         String t = (" " + (w.tags == null ? "" : w.tags.toLowerCase().replace(",", " ")) + " ");

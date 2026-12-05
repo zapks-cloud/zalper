@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.1.0
+- Pixabay removed. Images now come from Wallhaven only. No API key is embedded in the app.
+- Wallhaven results for categories and Home are sorted by favorites so Home is no longer empty.
+
 ## 1.0.1
 - Search responses are cached for 24 hours and requests are rate limited (Pixabay API terms).
 - Favorites keep a local copy of the image instead of linking to the source permanently.

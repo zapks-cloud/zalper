@@ -13,7 +13,7 @@ import java.util.ArrayDeque;
 
 public class Http {
     private static final long TTL_MS = 24L * 60 * 60 * 1000;
-    /** Stay well under Pixabay's 100 requests per 60 seconds and Wallhaven's 45 per minute. */
+    /** Stay well under Wallhaven's 45 per minute. */
     private static final int MAX_PER_MINUTE = 30;
     private static File cacheDir;
     private static final ArrayDeque<Long> recent = new ArrayDeque<>();
@@ -46,7 +46,7 @@ public class Http {
         recent.addLast(now);
     }
 
-    /** GET with a 24 hour on-disk cache (required by the Pixabay API terms). */
+    /** GET with a 24 hour on-disk cache (required by the rate limit). */
     public static String get(String url) throws Exception {
         File cf = null;
         if (cacheDir != null) {
@@ -58,7 +58,7 @@ public class Http {
         try {
             conn.setConnectTimeout(15000);
             conn.setReadTimeout(15000);
-            conn.setRequestProperty("User-Agent", "Zalper/1.0.1 (Android wallpaper app)");
+            conn.setRequestProperty("User-Agent", "Zalper/1.1.0 (Android wallpaper app)");
             if (conn.getResponseCode() == 429) throw new Exception("Too many requests, try again in a minute");
             BufferedReader r = new BufferedReader(new InputStreamReader(conn.getInputStream()));
             StringBuilder sb = new StringBuilder();
