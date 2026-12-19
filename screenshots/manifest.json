@@ -1,6 +1,6 @@
 {
   "package": "com.zapks.zalper",
-  "captured_at_utc": "2026-12-19T14:17:23Z",
+  "captured_at_utc": "2026-12-19T14:25:10Z",
   "device": {
     "ro.product.model": "sdk_gphone64_x86_64",
     "ro.build.version.sdk": "33"
@@ -12,11 +12,15 @@
     "12-tab-2.png",
     "13-tab-3.png",
     "14-tab-4.png",
+    "14-tab-4-scroll-1.png",
     "30-scroll-1.png"
   ],
   "missing": [
     "dup:02-start.png",
     "dup:04-main.png",
+    "dup:11-tab-1-scroll-1.png",
+    "dup:12-tab-2-scroll-1.png",
+    "dup:13-tab-3-scroll-1.png",
     "dup:30-scroll-2.png"
   ]
 }
