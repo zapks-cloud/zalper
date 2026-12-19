@@ -4,6 +4,5 @@
 
 - [01-launch.png](01-launch.png)
 - [02-start.png](02-start.png)
-- [04-main.png](04-main.png)
+- [11-tab-1.png](11-tab-1.png)
 - [30-scroll-1.png](30-scroll-1.png)
-- [30-scroll-2.png](30-scroll-2.png)
